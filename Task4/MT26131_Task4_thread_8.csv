@@ -1,0 +1,7 @@
+# started on Wed Jul 29 13:36:50 2026
+
+47952.47,msec,task-clock,47952470332,100.00,,
+21,,context-switches,47952470332,100.00,,
+2,,cpu-migrations,47952470332,100.00,,
+<not supported>,,cycles,0,100.00,,
+<not supported>,,instructions,0,100.00,,
